@@ -1,0 +1,83 @@
+id,name,name_ar,city,area,address,latitude,longitude,category,cuisine_type,healthy_score,price_range,phone,website
+1,Lychee,ليتشي,Cairo,Zamalek,26 July Street - Zamalek,30.0609,31.2243,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+2,Lychee,ليتشي,Cairo,Maadi,Street 254 - Maadi,29.9602,31.2569,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+3,Lychee,ليتشي,Cairo,New Cairo,EDNC - 90th Street - New Cairo,30.0282,31.4421,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+4,Lychee,ليتشي,Cairo,New Cairo,Swan Lake Katameya - New Cairo,30.0150,31.4350,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+5,Lychee,ليتشي,Cairo,New Cairo,Lake House - New Cairo,30.0200,31.4400,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+6,Lychee,ليتشي,Cairo,Heliopolis,Radisson Blu Hotel - Heliopolis,30.0916,31.3406,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+7,Lychee,ليتشي,Giza,Sheikh Zayed,Galleria 40 - Sheikh Zayed,30.0400,31.0100,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+8,Lychee,ليتشي,Giza,Sheikh Zayed,Walk of Cairo - Sheikh Zayed,30.0350,31.0050,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+9,Lychee,ليتشي,Giza,Sheikh Zayed,Palm Hills - Sheikh Zayed,30.0300,30.9900,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+10,Lychee,ليتشي,Giza,Sheikh Zayed,New Giza - Sheikh Zayed,30.0250,30.9850,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+11,Lychee,ليتشي,Red Sea,El Gouna,Abu Tig Marina - El Gouna,27.1826,33.8580,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+12,Diet House,دايت هاوس,Cairo,Mohandessin,104 Gameat El Dewal El Arabeya St - Mohandessin,30.0561,31.2005,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
+13,Diet House,دايت هاوس,Cairo,Heliopolis,101 Shehab El Din Khafaga St - Maryland - Heliopolis,30.0910,31.3290,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
+14,Diet House,دايت هاوس,Cairo,Maadi,15 Street 231 - Degla - Maadi,29.9610,31.2580,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
+15,Diet House,دايت هاوس,Cairo,Rehab City,Mall 1 - Ground Floor - Rehab City,30.0590,31.4920,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
+16,Diet House,دايت هاوس,Cairo,New Cairo,Miramar Mall - First Settlement,30.0200,31.4150,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
+17,Diet House,دايت هاوس,Giza,6th of October,6th of October City,29.9720,30.9440,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
+18,Freshii,فريشي,Cairo,Zamalek,Zamalek - Cairo,30.0609,31.2200,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
+19,Freshii,فريشي,Cairo,Heliopolis,Heliopolis - Cairo,30.0870,31.3400,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
+20,Freshii,فريشي,Cairo,Nasr City,Nasr City - Cairo,30.0500,31.3500,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
+21,Freshii,فريشي,Cairo,Sheraton,Masaken Sheraton - Cairo,30.1050,31.3600,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
+22,Dr. Diet,دكتور دايت,Cairo,Nasr City,2 El Emdad Wal Tamween St - Ext. Makram Ebeid - Nasr City,30.0561,31.3445,Healthy Meals,Diet Meals & Calculated Calories,8,$$,,
+23,Dr. Diet,دكتور دايت,Alexandria,Mandara,11 El Bostan St - Off Gamal Abdel Nasser - Mandara,31.2680,29.9830,Healthy Meals,Diet Meals & Calculated Calories,8,$$,,
+24,Lyfe Eatery & Juicebar,لايف,Cairo,Maadi,Street 214 - Degla - Maadi,29.9615,31.2575,Healthy Breakfast & Juices,Healthy Breakfast & Smoothies,9,$$$,01029852712,
+25,AÇAIRO,اساييرو,Cairo,Maadi,CSA - Maadi,29.9580,31.2620,Açaí Bowls,Açaí & Superfood Bowls,9,$$,,
+26,Copa Açaí,كوبا اساي,Cairo,New Cairo,The Drive - New Cairo,30.0280,31.4400,Açaí Bowls,Açaí Bowls & Smoothies,9,$$,,copaacai.org
+27,Copa Açaí,كوبا اساي,Giza,Sheikh Zayed,Walk of Cairo - Sheikh Zayed,30.0350,31.0050,Açaí Bowls,Açaí Bowls & Smoothies,9,$$,,copaacai.org
+28,be AÇAÍ,بي اساي,Cairo,Heliopolis,Almaza - Heliopolis,30.0900,31.3450,Açaí Bowls,Vegan & Gluten-Free Açaí,10,$$,,
+29,Parà Bowls,بارا بولز,Giza,Sheikh Zayed,Arkan Plaza - Sheikh Zayed,30.0380,31.0120,Superfood Bowls,Superfood Bowls & Juices,9,$$,,
+30,Foufa's,فوفاز,Cairo,New Cairo,5A by The Waterway - North 90th St - New Cairo,30.0280,31.4450,Healthy Sandwiches,Diverse Healthy Menu,8,$$,,
+31,Zero Calorie,زيرو كالوري,Giza,Sheikh Zayed,Near Zed Park - Sheikh Zayed,30.0320,31.0080,Diet Restaurant,Grilled & Diet Calculated Meals,9,$$,,
+32,Salad Master,سلطة ماستر,Cairo,Nasr City,15 Omar Saafan St - Off Tayaran St - Nasr City,30.0550,31.3480,Salads & Healthy,Salads & Soups & Grills,8,$,,
+33,Go Healthy,جو هيلثي,Cairo,Nasr City,Serag Mall - Nasr City,30.0480,31.3560,Healthy Meals,Healthy Egyptian Meals,8,$$,,gohealthy-egypt.com
+34,Go Healthy,جو هيلثي,Cairo,New Cairo,New Cairo,30.0280,31.4400,Healthy Meals,Healthy Egyptian Meals,8,$$,,gohealthy-egypt.com
+35,Nourish,نوريش,Cairo,Delivery Only,Cairo-wide delivery (Maadi - Zamalek - Heliopolis - New Cairo - Sheikh Zayed),30.0444,31.2357,Meal Prep Delivery,Meal Prep & Diet Plans,9,$$$,,nourishandco.online
+36,Fortes,فورتس,Alexandria,Fleming,Fleming - Alexandria,31.2150,29.9450,Healthy Restaurant,Healthy Meals,8,$$,,
+37,Teatro Eskendria,تياترو اسكندرية,Alexandria,Downtown,Downtown - Alexandria,31.2010,29.8940,Vegetarian Friendly,Vegetarian & Healthy Options,7,$$,,
+38,Sidra,سيدرا,Alexandria,Citadel Area,Near Qaitbay Citadel - Alexandria,31.2140,29.8860,Lebanese Healthy,Lebanese Salads & Grills,7,$$,,
+39,Badoux,بادوكس,Alexandria,Smouha,Smouha El Gedida - Alexandria,31.2100,29.9500,Healthy Restaurant,Healthy & Diet Options,7,$$,,
+40,Fit & Fresh,فيت اند فريش,Mansoura,University District,6 El Safa St - Behind University Stadium - Mansoura,31.0420,31.3780,Healthy Meals,Grilled Chicken & Salads with Calories,8,$$,,
+41,Just Diet,جاست دايت,Tanta,Downtown,El Motawakel St - Tanta,30.7870,31.0000,Diet Restaurant,Diet Meals & Grills,7,$,,
+42,Healthy House,هيلثي هاوس,Ismailia,Downtown,In front of Santa Maria Library - Ismailia,30.5960,32.2710,Healthy Restaurant,Healthy Meals,7,$$,,
+43,Abu Shokra,ابو شقرة,Giza,Sheikh Zayed,Shabab St - Atrium Plaza Mall - Sheikh Zayed,30.0350,31.0000,Grilled Healthy,Egyptian Grills & Salads,7,$$,,
+44,El Mohammady,المحمدي,Cairo,New Cairo,Arabella Plaza Mall - Gamal Abdel Nasser St - Fifth Settlement,30.0190,31.4320,Grilled Healthy,Premium Egyptian Grills,7,$$$,,
+45,Kasr El Kababgy,قصر الكبابجي,Cairo,New Cairo,North 90th St - Near Petrosport Club - Fifth Settlement,30.0300,31.4380,Grilled Healthy,Egyptian Grills & Salads,7,$$,,
+46,Kasr El Kababgy,قصر الكبابجي,Giza,Sheikh Zayed,Zayed Gate 4 - Boulevard Mall - Dahshur Link - Sheikh Zayed,30.0280,31.0050,Grilled Healthy,Egyptian Grills & Salads,7,$$,,
+47,Ibn El Sham,ابن الشام,Cairo,Rehab City,Eastern Market - Rehab City - New Cairo,30.0600,31.4900,Syrian Healthy,Syrian Grills & Fresh Salads,7,$$,,
+48,Two Spoons,معلقتين,Cairo,New Cairo,Cloud 9 Mall - Mohamed Naguib Axis - Fifth Settlement,30.0250,31.4350,Healthy Diverse,Healthy & Fresh Options,8,$$,,
+49,Abu Khaled Grills,مشويات ابو خالد,Giza,Sheikh Zayed,Between Gate 4 & Gate 5 - Dahshur Link - Sheikh Zayed,30.0270,31.0030,Grilled Healthy,Egyptian Grills,6,$,,
+50,Daily Mealz,ديلي ميلز,Cairo,Delivery Only,Cairo & Giza - Multiple restaurants delivery subscription,30.0444,31.2357,Meal Subscription,Diet & Healthy Meal Subscriptions,8,$$,,dailymealz.com
+51,Lychee,ليتشي,Cairo,New Cairo,Cairo Festival City Mall - New Cairo,30.0280,31.4100,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+52,Lychee,ليتشي,Cairo,New Cairo,Katameya Heights - New Cairo,30.0100,31.4200,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+53,Diet House,دايت هاوس,Cairo,Heliopolis,114 El Thawra St - Heliopolis,30.0870,31.3300,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
+54,Freshii,فريشي,Cairo,New Nozha,New Nozha - Cairo,30.1100,31.3500,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,
+55,Freshii,فريشي,Cairo,Roxi,Roxi - Heliopolis,30.0890,31.3380,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,
+56,Lychee,ليتشي,Cairo,New Cairo,Cody Sports Club - New Cairo,30.0220,31.4380,Healthy Juices & Bowls,Smoothies & Salads,9,$$,15522,lycheeegypt.com
+57,Abu Auf,ابو عوف,Cairo,Multiple,Multiple branches across Cairo malls,30.0444,31.2357,Healthy Snacks & Retail,Nuts & Dried Fruits & Healthy Snacks,7,$,,abuauf.com
+58,Abu Auf,ابو عوف,Alexandria,Multiple,Multiple branches across Alexandria,31.2001,29.9187,Healthy Snacks & Retail,Nuts & Dried Fruits & Healthy Snacks,7,$,,abuauf.com
+59,Abu Auf,ابو عوف,Giza,Multiple,Multiple branches - 6th October & Sheikh Zayed,29.9720,30.9440,Healthy Snacks & Retail,Nuts & Dried Fruits & Healthy Snacks,7,$,,abuauf.com
+60,Gourmet Alexandria,جورميه اسكندرية,Alexandria,Downtown,Downtown - Alexandria,31.2010,29.9000,Health Store,Healthy & Organic Products,7,$$,,
+61,Saladora,سالادورا,Cairo,Heliopolis,Heliopolis - Cairo,30.0911,31.3256,Salads,Customized Salads & Wraps,8,,,
+62,Lyfe,لايف,Cairo,New Cairo,New Cairo,30.0333,31.4833,Healthy Bowls,Poke Bowls & Avocado Toasts,9,$,,
+63,Be Good To You,بي جود تو يو,Cairo,Katameya Heights,Katameya Heights - New Cairo,30.0074,31.4089,Gourmet Healthy,Keto & High-Protein Meals,9,$,,
+64,In Season,ان سيزون,Cairo,Zamalek,Zamalek - Cairo,30.0626,31.2168,Fresh Healthy,Fresh Salads & Grain Bowls,9,,,
+65,Lettuceat,لاتوسيت,Cairo,Zamalek,Zamalek - Cairo,30.0619,31.2210,Salads & Healthy,Custom Salads & Healthy Wraps,8,,,
+66,Zooba,زوبا,Cairo,Korba,Korba - Heliopolis,30.0910,31.3215,Egyptian Local Healthy,Foul & Lentil Bowls (Plant-Based Protein),8,,,
+67,Kcal,كيكال,Giza,Sheikh Zayed,Sheikh Zayed,30.0211,30.9856,Calorie-Counted,Measured Macros & Healthy Fast Food,9,,,
+68,Crave,كريف,Giza,Sheikh Zayed,Arkan Plaza - Sheikh Zayed,30.0215,30.9850,International Healthy,Dedicated Low-Calorie Menu,8,$,,
+69,Green Pan,جرين بان,Giza,Dokki,Dokki - Giza,30.0380,31.2015,Healthy Delivery,Pre-Calculated Macros & Meal Plans,8,,,
+70,Gooda Lounge,جودا لاونج,Alexandria,Smouha,Smouha - Alexandria,31.2156,29.9425,Healthy Casual,Grilled Proteins & Healthy Breakfast,7,,,
+71,Balbaa,بلبع,Alexandria,Sidi Bishr,Sidi Bishr - Alexandria,31.2654,30.0123,Grill & Seafood,High Protein Grilled Fish & Meats,7,,,
+72,Roastery,روستري,Alexandria,Roushdy,Roushdy - Alexandria,31.2345,29.9567,Casual Healthy,Fresh Salads & Grilled Chicken,7,,,
+73,Abu Auf,ابو عوف,Al Obour City,Carrefour Obour,Carrefour Obour - Al Obour City,30.1735,31.4721,Healthy Snacks & Retail,Nuts & Protein Bars & Healthy Alternatives,7,$,,abuauf.com
+74,TBS,تي بي اس,Al Obour City,Golf City Mall,Golf City Mall - Al Obour City,30.1718,31.4729,Light Bakery,Bran Sandwiches & Light Salads,7,$,,
+75,Abu Mazen El Souri,ابو مازن السوري,Al Obour City,1st District,1st District - Al Obour City,30.2223,31.4827,Casual Grill,Half Grilled Chicken Without Fat,6,$,,
+76,Ibn Al-Balad,ابن البلد,Qalyubia,Benha,Benha - Qalyubia,30.4651,31.1852,Grill Traditional,Grilled Chicken & Kofta,6,$,,
+77,Fares Seafood,فارس للمأكولات البحرية,South Sinai,Sharm El Sheikh,Sharm El Sheikh,27.8654,34.2954,Seafood,Omega-3 Rich Grilled Fish & Shrimp,7,,,
+78,The Vegan Lab,ذا فيجان لاب,South Sinai,Dahab,Dahab,28.4951,34.5123,Vegan Healthy,Plant-Based Bowls & Smoothies,9,,,
+79,El Halaby,الحلبي,Dakahlia,Mansoura,Mansoura - Dakahlia,31.0425,31.3789,Grill,Grilled Meats Without Added Fats,6,$,,
+80,Kastan,كاستن,Port Said,El Tarh El Bahr,El Tarh El Bahr - Port Said,31.2652,32.2987,Seafood,Fresh Grilled Seafood,7,,,
+81,Hosny,حسني,Gharbia,Tanta,Tanta - Gharbia,30.7915,31.0010,Grill & Seafood,Grilled High-Protein Options,7,$,,
+82,Freshi Ice Sticks,فريشي ايس ستيكس,Cairo,Madinaty,Madinaty - Cairo,30.0954,31.6212,Healthy Desserts,Fresh Fruit Popsicles & Zero Sugar,8,$,,
