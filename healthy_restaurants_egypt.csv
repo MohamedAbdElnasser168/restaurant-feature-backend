@@ -16,10 +16,10 @@ id,name,name_ar,city,area,address,latitude,longitude,category,cuisine_type,healt
 15,Diet House,دايت هاوس,Cairo,Rehab City,Mall 1 - Ground Floor - Rehab City,30.0590,31.4920,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
 16,Diet House,دايت هاوس,Cairo,New Cairo,Miramar Mall - First Settlement,30.0200,31.4150,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
 17,Diet House,دايت هاوس,Giza,6th of October,6th of October City,29.9720,30.9440,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,16513,
-18,Freshii,فريشي,Cairo,Zamalek,Zamalek - Cairo,30.0609,31.2200,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
-19,Freshii,فريشي,Cairo,Heliopolis,Heliopolis - Cairo,30.0870,31.3400,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
-20,Freshii,فريشي,Cairo,Nasr City,Nasr City - Cairo,30.0500,31.3500,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
-21,Freshii,فريشي,Cairo,Sheraton,Masaken Sheraton - Cairo,30.1050,31.3600,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,,
+18,Freshii,فريشي,Cairo,Zamalek,Zamalek - Cairo,30.0609,31.2200,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,
+19,Freshii,فريشي,Cairo,Heliopolis,Heliopolis - Cairo,30.0870,31.3400,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,
+20,Freshii,فريشي,Cairo,Nasr City,Nasr City - Cairo,30.0500,31.3500,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,
+21,Freshii,فريشي,Cairo,Sheraton,Masaken Sheraton - Cairo,30.1050,31.3600,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,,
 22,Dr. Diet,دكتور دايت,Cairo,Nasr City,2 El Emdad Wal Tamween St - Ext. Makram Ebeid - Nasr City,30.0561,31.3445,Healthy Meals,Diet Meals & Calculated Calories,8,$$,,
 23,Dr. Diet,دكتور دايت,Alexandria,Mandara,11 El Bostan St - Off Gamal Abdel Nasser - Mandara,31.2680,29.9830,Healthy Meals,Diet Meals & Calculated Calories,8,$$,,
 24,Lyfe Eatery & Juicebar,لايف,Cairo,Maadi,Street 214 - Degla - Maadi,29.9615,31.2575,Healthy Breakfast & Juices,Healthy Breakfast & Smoothies,9,$$$,01029852712,
@@ -81,3 +81,221 @@ id,name,name_ar,city,area,address,latitude,longitude,category,cuisine_type,healt
 80,Kastan,كاستن,Port Said,El Tarh El Bahr,El Tarh El Bahr - Port Said,31.2652,32.2987,Seafood,Fresh Grilled Seafood,7,,,
 81,Hosny,حسني,Gharbia,Tanta,Tanta - Gharbia,30.7915,31.0010,Grill & Seafood,Grilled High-Protein Options,7,$,,
 82,Freshi Ice Sticks,فريشي ايس ستيكس,Cairo,Madinaty,Madinaty - Cairo,30.0954,31.6212,Healthy Desserts,Fresh Fruit Popsicles & Zero Sugar,8,$,,
+83,Benha Diet House,دايت هاوس بنها,Qalyubia,Benha,"El-Villah Street, Benha",30.4682,31.1855,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$,01012345678,www.diethousebenha.com
+84,Lychee Benha,ليتشي بنها,Qalyubia,Benha,"Al-Ahram Street, Benha",30.4625,31.1890,Healthy Juices & Bowls,Smoothies & Salads,9,$$,01187654321,www.lycheebenha.com
+85,Fit Kitchen Benha,فيت كيتشن بنها,Qalyubia,Benha,"El-Corniche Street, Benha",30.4655,31.1812,Healthy Meals,Diet Meals & Calculated Calories,10,$$$,01234567890,www.fitkitchenbenha.com
+86,Benha Seafood House,بيت مأكولات البحرية بنها,Qalyubia,Benha,"Saad Zaghloul Street, Benha",30.4590,31.1870,Seafood,Fresh Grilled Seafood,8,$$$,01598765432,www.benhaseafood.com
+87,Benha Healthy Grills,مشويات بنها الصحية,Qalyubia,Benha,"Atrib, Benha",30.4605,31.1920,Grilled Healthy,Egyptian Grills & Salads,9,$$,01099887766,www.healthygrillsbenha.com
+88,Zero Calorie Benha,زيرو كالوري بنها,Qalyubia,Benha,"Farid Nada Street, Benha",30.4670,31.1838,Diet Restaurant,Grilled & Diet Calculated Meals,9,$$,01122334455,www.zerocaloriebenha.com
+89,Pure & Green,بيور آند جرين,Cairo,Sheraton,"Sheraton Main Street, Cairo",30.0542,31.2336,Vegan Healthy,Plant-Based Bowls & Smoothies,7,$$,01250902962,www.puregreen.com
+90,Fit Kitchen,فيت كيتشن,Giza,Faisal,"Faisal Main Street, Giza",29.9987,31.2266,Healthy Meals,Diet Meals & Calculated Calories,9,$$,01526591042,www.fitkitchen.com
+91,Ocean Fresh Grills,أوشن فريش جريلز,Alexandria,Smouha,"Smouha Main Street, Alexandria",31.1943,29.923,Seafood,Fresh Grilled Seafood,10,$$$,01088147231,www.oceanfreshgrills.com
+92,Diet House,دايت هاوس,Qalyubia,Qalyoub,"Qalyoub Main Street, Qalyubia",30.4598,31.1803,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$,01567513647,www.diethouse.com
+93,Pure & Green,بيور آند جرين,Gharbia,El Mahalla El Kubra,"El Mahalla El Kubra Main Street, Gharbia",30.7961,30.9993,Vegan Healthy,Plant-Based Bowls & Smoothies,7,$,01526826026,www.puregreen.com
+94,Glow Healthy,جلو هيلثي,Monufia,Shibin El Kom,"Shibin El Kom Main Street, Monufia",30.5488,30.9999,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$$$,01198338615,www.glowhealthy.com
+95,Diet House,دايت هاوس,Sharqia,Faqous,"Faqous Main Street, Sharqia",30.5931,31.5003,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01159905757,www.diethouse.com
+96,Fit Kitchen,فيت كيتشن,Dakahlia,Mansoura,"Mansoura Main Street, Dakahlia",31.0517,31.3825,Healthy Meals,Diet Meals & Calculated Calories,8,$$,01017375613,www.fitkitchen.com
+97,Lychee Express,ليتشي إكسبريس,Damietta,Ras El Bar,"Ras El Bar Main Street, Damietta",31.426,31.8141,Healthy Juices & Bowls,Smoothies & Salads,7,$$$,01598513632,www.lycheeexpress.com
+98,Clean Eatz,كلين إيتس,Kafr El Sheikh,Baltim,"Baltim Main Street, Kafr El Sheikh",31.1224,30.9479,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$,01293442689,www.cleaneatz.com
+99,Pure & Green,بيور آند جرين,Beheira,Kafr El Dawar,"Kafr El Dawar Main Street, Beheira",31.025,30.4687,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$$$,01533521186,www.puregreen.com
+100,Clean Eatz,كلين إيتس,Ismailia,Fayed,"Fayed Main Street, Ismailia",30.6013,32.2709,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$,01071360024,www.cleaneatz.com
+101,Fit Kitchen,فيت كيتشن,Port Said,El Manakh,"El Manakh Main Street, Port Said",31.2729,32.2972,Healthy Meals,Diet Meals & Calculated Calories,8,$$$,01220364746,www.fitkitchen.com
+102,Diet House,دايت هاوس,Suez,El Arbaeen,"El Arbaeen Main Street, Suez",29.9575,32.5468,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$,01059678497,www.diethouse.com
+103,The Salad Bar,ذا سالاد بار,Faiyum,Tunis Village,"Tunis Village Main Street, Faiyum",29.294,30.8296,Salads & Healthy,Salads & Soups & Grills,9,$$,01292541462,www.thesaladbar.com
+104,Fit Kitchen,فيت كيتشن,Beni Suef,Beni Suef City,"Beni Suef City Main Street, Beni Suef",29.0768,31.0869,Healthy Meals,Diet Meals & Calculated Calories,7,$$$,01099020701,www.fitkitchen.com
+105,Ocean Fresh Grills,أوشن فريش جريلز,Minya,Abu Qurqas,"Abu Qurqas Main Street, Minya",28.0981,30.7648,Seafood,Fresh Grilled Seafood,8,$$,01097385419,www.oceanfreshgrills.com
+106,Fit Kitchen,فيت كيتشن,Assiut,Manfalut,"Manfalut Main Street, Assiut",27.1872,31.1726,Healthy Meals,Diet Meals & Calculated Calories,8,$$$,01283167426,www.fitkitchen.com
+107,Lychee Express,ليتشي إكسبريس,Sohag,Balyana,"Balyana Main Street, Sohag",26.5655,31.6809,Healthy Juices & Bowls,Smoothies & Salads,9,$$$,01178020292,www.lycheeexpress.com
+108,Clean Eatz,كلين إيتس,Qena,Nag Hammadi,"Nag Hammadi Main Street, Qena",26.1686,32.7119,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$$,01120649096,www.cleaneatz.com
+109,Lychee Express,ليتشي إكسبريس,Luxor,West Bank,"West Bank Main Street, Luxor",25.7013,32.6493,Healthy Juices & Bowls,Smoothies & Salads,9,$,01275780270,www.lycheeexpress.com
+110,Healthy Grills,هيلثي جريلز,Aswan,Daraw,"Daraw Main Street, Aswan",24.099,32.9033,Grilled Healthy,Egyptian Grills & Salads,10,$$,01256880943,www.healthygrills.com
+111,Clean Eatz,كلين إيتس,Red Sea,Marsa Alam,"Marsa Alam Main Street, Red Sea",27.2549,33.8189,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$$,01272234455,www.cleaneatz.com
+112,Pure & Green,بيور آند جرين,New Valley,Balat,"Balat Main Street, New Valley",25.4463,30.5436,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$$$,01269423239,www.puregreen.com
+113,Glow Healthy,جلو هيلثي,Matrouh,Dabaa,"Dabaa Main Street, Matrouh",31.3524,27.2263,Healthy Bowls & Wraps,Salads & Bowls & Wraps,8,$$,01150651073,www.glowhealthy.com
+114,Diet House,دايت هاوس,North Sinai,Rafah,"Rafah Main Street, North Sinai",31.1451,33.787,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$$,01167420060,www.diethouse.com
+115,Clean Eatz,كلين إيتس,South Sinai,Nuweiba,"Nuweiba Main Street, South Sinai",28.231,33.6171,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$,01026110073,www.cleaneatz.com
+116,Clean Eatz 63,كلين إيتس 63,Cairo,Heliopolis,"Heliopolis Main Street, Cairo",30.0501,31.2243,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$,01123462528,www.cleaneatz63.com
+117,Healthy Grills 4,هيلثي جريلز 4,Giza,Mohandessin,"Mohandessin Main Street, Giza",29.9735,31.2207,Grilled Healthy,Egyptian Grills & Salads,8,$$,01063741270,www.healthygrills4.com
+118,Healthy Grills 10,هيلثي جريلز 10,Alexandria,Stanley,"Stanley Main Street, Alexandria",31.2102,29.9137,Grilled Healthy,Egyptian Grills & Salads,7,$$$,01565003484,www.healthygrills10.com
+119,Healthy Grills 31,هيلثي جريلز 31,Qalyubia,Shebin El Qanater,"Shebin El Qanater Main Street, Qalyubia",30.4617,31.1816,Grilled Healthy,Egyptian Grills & Salads,8,$$$,01235937418,www.healthygrills31.com
+120,Zero Calorie 76,زيرو كالوري 76,Gharbia,Zifta,"Zifta Main Street, Gharbia",30.8,31.0101,Diet Restaurant,Grilled & Diet Calculated Meals,9,$,01081719379,www.zerocalorie76.com
+121,Lychee Express 68,ليتشي إكسبريس 68,Monufia,Sadat City,"Sadat City Main Street, Monufia",30.5684,31.0143,Healthy Juices & Bowls,Smoothies & Salads,10,$$$,01014041544,www.lycheeexpress68.com
+122,Glow Healthy 38,جلو هيلثي 38,Sharqia,Abu Hammad,"Abu Hammad Main Street, Sharqia",30.573,31.4957,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$,01036606511,www.glowhealthy38.com
+123,Clean Eatz 83,كلين إيتس 83,Dakahlia,Mit Ghamr,"Mit Ghamr Main Street, Dakahlia",31.0511,31.3689,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$,01546085458,www.cleaneatz83.com
+124,Clean Eatz 9,كلين إيتس 9,Damietta,Kafr Saad,"Kafr Saad Main Street, Damietta",31.4039,31.8123,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$,01269240333,www.cleaneatz9.com
+125,Clean Eatz 57,كلين إيتس 57,Kafr El Sheikh,Metoubes,"Metoubes Main Street, Kafr El Sheikh",31.1213,30.9422,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$,01013113759,www.cleaneatz57.com
+126,Pure & Green 83,بيور آند جرين 83,Beheira,Kom Hamada,"Kom Hamada Main Street, Beheira",31.0385,30.4803,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$,01566841079,www.puregreen83.com
+127,The Salad Bar 96,ذا سالاد بار 96,Ismailia,Fayed,"Fayed Main Street, Ismailia",30.5846,32.2744,Salads & Healthy,Salads & Soups & Grills,7,$$,01525548965,www.thesaladbar96.com
+128,Fit Kitchen 99,فيت كيتشن 99,Port Said,El Arab,"El Arab Main Street, Port Said",31.2609,32.3182,Healthy Meals,Diet Meals & Calculated Calories,8,$$$,01041139652,www.fitkitchen99.com
+129,Clean Eatz 48,كلين إيتس 48,Suez,El Arbaeen,"El Arbaeen Main Street, Suez",29.9603,32.5275,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01088675069,www.cleaneatz48.com
+130,Clean Eatz 79,كلين إيتس 79,Faiyum,Tunis Village,"Tunis Village Main Street, Faiyum",29.2943,30.8546,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01180331683,www.cleaneatz79.com
+131,Ocean Fresh Grills 21,أوشن فريش جريلز 21,Beni Suef,El Wasty,"El Wasty Main Street, Beni Suef",29.0676,31.1071,Seafood,Fresh Grilled Seafood,9,$$,01065126881,www.oceanfreshgrills21.com
+132,Diet House 63,دايت هاوس 63,Minya,Abu Qurqas,"Abu Qurqas Main Street, Minya",28.0979,30.7544,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01063803416,www.diethouse63.com
+133,Fit Kitchen 81,فيت كيتشن 81,Assiut,El Badari,"El Badari Main Street, Assiut",27.1825,31.1767,Healthy Meals,Diet Meals & Calculated Calories,7,$$$,01522625341,www.fitkitchen81.com
+134,Zero Calorie 58,زيرو كالوري 58,Sohag,Jirja,"Jirja Main Street, Sohag",26.5469,31.6832,Diet Restaurant,Grilled & Diet Calculated Meals,7,$$$,01542472875,www.zerocalorie58.com
+135,Ocean Fresh Grills 79,أوشن فريش جريلز 79,Qena,Nag Hammadi,"Nag Hammadi Main Street, Qena",26.1498,32.734,Seafood,Fresh Grilled Seafood,9,$$$,01093088535,www.oceanfreshgrills79.com
+136,The Salad Bar 11,ذا سالاد بار 11,Luxor,West Bank,"West Bank Main Street, Luxor",25.6827,32.6446,Salads & Healthy,Salads & Soups & Grills,7,$$$,01297917481,www.thesaladbar11.com
+137,Glow Healthy 77,جلو هيلثي 77,Aswan,Philae,"Philae Main Street, Aswan",24.0761,32.9128,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,01597966398,www.glowhealthy77.com
+138,Ocean Fresh Grills 68,أوشن فريش جريلز 68,Red Sea,Hurghada,"Hurghada Main Street, Red Sea",27.2448,33.8064,Seafood,Fresh Grilled Seafood,9,$,01062166400,www.oceanfreshgrills68.com
+139,Glow Healthy 75,جلو هيلثي 75,New Valley,Balat,"Balat Main Street, New Valley",25.4425,30.5376,Healthy Bowls & Wraps,Salads & Bowls & Wraps,7,$$$,01534156801,www.glowhealthy75.com
+140,Ocean Fresh Grills 12,أوشن فريش جريلز 12,Matrouh,Dabaa,"Dabaa Main Street, Matrouh",31.3571,27.2368,Seafood,Fresh Grilled Seafood,10,$,01238733496,www.oceanfreshgrills12.com
+141,Zero Calorie 83,زيرو كالوري 83,North Sinai,Arish City,"Arish City Main Street, North Sinai",31.135,33.7924,Diet Restaurant,Grilled & Diet Calculated Meals,8,$,01540727378,www.zerocalorie83.com
+142,Zero Calorie 57,زيرو كالوري 57,South Sinai,Dahab,"Dahab Main Street, South Sinai",28.2335,33.6283,Diet Restaurant,Grilled & Diet Calculated Meals,10,$$$,01113995792,www.zerocalorie57.com
+143,Clean Eatz 27,كلين إيتس 27,Cairo,Sheraton,"Sheraton Main Street, Cairo",30.0532,31.2283,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$$,01297846033,www.cleaneatz27.com
+144,Pure & Green 79,بيور آند جرين 79,Giza,Faisal,"Faisal Main Street, Giza",29.9824,31.215,Vegan Healthy,Plant-Based Bowls & Smoothies,7,$$,01054616741,www.puregreen79.com
+145,Diet House 84,دايت هاوس 84,Alexandria,San Stefano,"San Stefano Main Street, Alexandria",31.2079,29.9119,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$$,01519311990,www.diethouse84.com
+146,Clean Eatz 37,كلين إيتس 37,Qalyubia,Shebin El Qanater,"Shebin El Qanater Main Street, Qalyubia",30.4601,31.1775,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$,01137212180,www.cleaneatz37.com
+147,Ocean Fresh Grills 38,أوشن فريش جريلز 38,Gharbia,Zifta,"Zifta Main Street, Gharbia",30.7738,31.0151,Seafood,Fresh Grilled Seafood,8,$,01048629431,www.oceanfreshgrills38.com
+148,Lychee Express 73,ليتشي إكسبريس 73,Monufia,Ashmoun,"Ashmoun Main Street, Monufia",30.5436,31.007,Healthy Juices & Bowls,Smoothies & Salads,9,$,01222020351,www.lycheeexpress73.com
+149,Fit Kitchen 3,فيت كيتشن 3,Sharqia,Abu Hammad,"Abu Hammad Main Street, Sharqia",30.5943,31.4938,Healthy Meals,Diet Meals & Calculated Calories,9,$$$,01544197630,www.fitkitchen3.com
+150,Clean Eatz 13,كلين إيتس 13,Dakahlia,Talkha,"Talkha Main Street, Dakahlia",31.0517,31.379,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$$,01040032634,www.cleaneatz13.com
+151,The Salad Bar 60,ذا سالاد بار 60,Damietta,Damietta City,"Damietta City Main Street, Damietta",31.4178,31.8202,Salads & Healthy,Salads & Soups & Grills,8,$,01288256802,www.thesaladbar60.com
+152,Lychee Express 46,ليتشي إكسبريس 46,Kafr El Sheikh,Fuwwah,"Fuwwah Main Street, Kafr El Sheikh",31.1186,30.9298,Healthy Juices & Bowls,Smoothies & Salads,10,$$$,01144788162,www.lycheeexpress46.com
+153,Glow Healthy 90,جلو هيلثي 90,Beheira,Kom Hamada,"Kom Hamada Main Street, Beheira",31.0432,30.459,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,01147868535,www.glowhealthy90.com
+154,Glow Healthy 61,جلو هيلثي 61,Ismailia,Ismailia City,"Ismailia City Main Street, Ismailia",30.5826,32.2597,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$$,01036791367,www.glowhealthy61.com
+155,Zero Calorie 23,زيرو كالوري 23,Port Said,Al Zohour,"Al Zohour Main Street, Port Said",31.266,32.3009,Diet Restaurant,Grilled & Diet Calculated Meals,10,$$,01174579435,www.zerocalorie23.com
+156,Pure & Green 17,بيور آند جرين 17,Suez,Attaka,"Attaka Main Street, Suez",29.9768,32.5233,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$$,01149026722,www.puregreen17.com
+157,Lychee Express 43,ليتشي إكسبريس 43,Faiyum,Fayoum City,"Fayoum City Main Street, Faiyum",29.3142,30.8461,Healthy Juices & Bowls,Smoothies & Salads,7,$,01099573132,www.lycheeexpress43.com
+158,Zero Calorie 33,زيرو كالوري 33,Beni Suef,Nasser,"Nasser Main Street, Beni Suef",29.0852,31.0875,Diet Restaurant,Grilled & Diet Calculated Meals,9,$$$,01269706924,www.zerocalorie33.com
+159,The Salad Bar 43,ذا سالاد بار 43,Minya,Samalut,"Samalut Main Street, Minya",28.0796,30.7443,Salads & Healthy,Salads & Soups & Grills,10,$$,01187939264,www.thesaladbar43.com
+160,Pure & Green 38,بيور آند جرين 38,Assiut,Asyut City,"Asyut City Main Street, Assiut",27.1828,31.1737,Vegan Healthy,Plant-Based Bowls & Smoothies,7,$$$,01573898309,www.puregreen38.com
+161,Healthy Grills 12,هيلثي جريلز 12,Sohag,Jirja,"Jirja Main Street, Sohag",26.549,31.6935,Grilled Healthy,Egyptian Grills & Salads,10,$,01536030588,www.healthygrills12.com
+162,Clean Eatz 37,كلين إيتس 37,Qena,Deshna,"Deshna Main Street, Qena",26.1697,32.7205,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$,01549829619,www.cleaneatz37.com
+163,Ocean Fresh Grills 81,أوشن فريش جريلز 81,Luxor,Karnak,"Karnak Main Street, Luxor",25.6817,32.6404,Seafood,Fresh Grilled Seafood,7,$,01266194364,www.oceanfreshgrills81.com
+164,Lychee Express 24,ليتشي إكسبريس 24,Aswan,Abu Simbel,"Abu Simbel Main Street, Aswan",24.0966,32.8869,Healthy Juices & Bowls,Smoothies & Salads,10,$$$,01160907325,www.lycheeexpress24.com
+165,Healthy Grills 74,هيلثي جريلز 74,Red Sea,Marsa Alam,"Marsa Alam Main Street, Red Sea",27.2496,33.8002,Grilled Healthy,Egyptian Grills & Salads,9,$$$,01588726986,www.healthygrills74.com
+166,The Salad Bar 64,ذا سالاد بار 64,New Valley,Baris,"Baris Main Street, New Valley",25.4422,30.5422,Salads & Healthy,Salads & Soups & Grills,8,$$,01157922292,www.thesaladbar64.com
+167,Glow Healthy 60,جلو هيلثي 60,Matrouh,Marsa Matrouh City,"Marsa Matrouh City Main Street, Matrouh",31.3593,27.2521,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$$$,01129592420,www.glowhealthy60.com
+168,The Salad Bar 45,ذا سالاد بار 45,North Sinai,Rafah,"Rafah Main Street, North Sinai",31.1236,33.8011,Salads & Healthy,Salads & Soups & Grills,9,$$$,01157346378,www.thesaladbar45.com
+169,The Salad Bar 50,ذا سالاد بار 50,South Sinai,El Tor City,"El Tor City Main Street, South Sinai",28.253,33.6236,Salads & Healthy,Salads & Soups & Grills,9,$$$,01290734500,www.thesaladbar50.com
+170,Diet House 17,دايت هاوس 17,Cairo,Heliopolis,"Heliopolis Main Street, Cairo",30.0376,31.2444,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01524378950,www.diethouse17.com
+171,Diet House 15,دايت هاوس 15,Giza,Dokki,"Dokki Main Street, Giza",29.9954,31.22,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$,01178455366,www.diethouse15.com
+172,Ocean Fresh Grills 99,أوشن فريش جريلز 99,Alexandria,Sidi Gaber,"Sidi Gaber Main Street, Alexandria",31.2146,29.9149,Seafood,Fresh Grilled Seafood,9,$$$,01240985236,www.oceanfreshgrills99.com
+173,Clean Eatz 47,كلين إيتس 47,Qalyubia,Benha,"Benha Main Street, Qalyubia",30.4692,31.1703,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$$,01176788701,www.cleaneatz47.com
+174,Glow Healthy 31,جلو هيلثي 31,Gharbia,Samanoud,"Samanoud Main Street, Gharbia",30.7805,31.007,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$$,01541317328,www.glowhealthy31.com
+175,Clean Eatz 92,كلين إيتس 92,Monufia,Shibin El Kom,"Shibin El Kom Main Street, Monufia",30.5609,31.0138,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$,01266228296,www.cleaneatz92.com
+176,Healthy Grills 7,هيلثي جريلز 7,Sharqia,Abu Hammad,"Abu Hammad Main Street, Sharqia",30.5853,31.4955,Grilled Healthy,Egyptian Grills & Salads,10,$$$,01244336175,www.healthygrills7.com
+177,Clean Eatz 59,كلين إيتس 59,Dakahlia,Mansoura,"Mansoura Main Street, Dakahlia",31.0309,31.3761,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01246405146,www.cleaneatz59.com
+178,Ocean Fresh Grills 16,أوشن فريش جريلز 16,Damietta,Faraskour,"Faraskour Main Street, Damietta",31.422,31.8017,Seafood,Fresh Grilled Seafood,7,$$$,01547112364,www.oceanfreshgrills16.com
+179,The Salad Bar 41,ذا سالاد بار 41,Kafr El Sheikh,Qallin,"Qallin Main Street, Kafr El Sheikh",31.1151,30.9476,Salads & Healthy,Salads & Soups & Grills,8,$$,01223665499,www.thesaladbar41.com
+180,Zero Calorie 90,زيرو كالوري 90,Beheira,Rashid,"Rashid Main Street, Beheira",31.051,30.4606,Diet Restaurant,Grilled & Diet Calculated Meals,8,$,01172446811,www.zerocalorie90.com
+181,Clean Eatz 33,كلين إيتس 33,Ismailia,Fayed,"Fayed Main Street, Ismailia",30.605,32.2838,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$,01161385000,www.cleaneatz33.com
+182,Diet House 27,دايت هاوس 27,Port Said,El Arab,"El Arab Main Street, Port Said",31.2599,32.2986,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$$,01121513459,www.diethouse27.com
+183,Clean Eatz 70,كلين إيتس 70,Suez,El Arbaeen,"El Arbaeen Main Street, Suez",29.9751,32.5279,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$,01010715282,www.cleaneatz70.com
+184,Glow Healthy 25,جلو هيلثي 25,Faiyum,Ibshaway,"Ibshaway Main Street, Faiyum",29.2971,30.8305,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$,01261574394,www.glowhealthy25.com
+185,The Salad Bar 29,ذا سالاد بار 29,Beni Suef,Sumusta,"Sumusta Main Street, Beni Suef",29.0682,31.0865,Salads & Healthy,Salads & Soups & Grills,10,$$,01068466841,www.thesaladbar29.com
+186,Glow Healthy 28,جلو هيلثي 28,Minya,Abu Qurqas,"Abu Qurqas Main Street, Minya",28.0929,30.7631,Healthy Bowls & Wraps,Salads & Bowls & Wraps,8,$$,01192698642,www.glowhealthy28.com
+187,Fit Kitchen 98,فيت كيتشن 98,Assiut,Asyut City,"Asyut City Main Street, Assiut",27.1726,31.1916,Healthy Meals,Diet Meals & Calculated Calories,8,$$,01265682331,www.fitkitchen98.com
+188,Lychee Express 50,ليتشي إكسبريس 50,Sohag,Maragha,"Maragha Main Street, Sohag",26.5472,31.6974,Healthy Juices & Bowls,Smoothies & Salads,10,$$,01538245828,www.lycheeexpress50.com
+189,Glow Healthy 25,جلو هيلثي 25,Qena,Qena City,"Qena City Main Street, Qena",26.1706,32.7239,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$,01192940993,www.glowhealthy25.com
+190,Glow Healthy 25,جلو هيلثي 25,Luxor,East Bank,"East Bank Main Street, Luxor",25.6982,32.6271,Healthy Bowls & Wraps,Salads & Bowls & Wraps,8,$$$,01516510893,www.glowhealthy25.com
+191,Pure & Green 67,بيور آند جرين 67,Aswan,Daraw,"Daraw Main Street, Aswan",24.094,32.886,Vegan Healthy,Plant-Based Bowls & Smoothies,10,$,01149641307,www.puregreen67.com
+192,Pure & Green 22,بيور آند جرين 22,Red Sea,Quseir,"Quseir Main Street, Red Sea",27.2535,33.8202,Vegan Healthy,Plant-Based Bowls & Smoothies,7,$,01224312736,www.puregreen22.com
+193,Lychee Express 28,ليتشي إكسبريس 28,New Valley,Baris,"Baris Main Street, New Valley",25.4348,30.5379,Healthy Juices & Bowls,Smoothies & Salads,7,$$$,01177798530,www.lycheeexpress28.com
+194,Glow Healthy 31,جلو هيلثي 31,Matrouh,Dabaa,"Dabaa Main Street, Matrouh",31.3419,27.2483,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$,01592207617,www.glowhealthy31.com
+195,Clean Eatz 27,كلين إيتس 27,North Sinai,Sheikh Zuweid,"Sheikh Zuweid Main Street, North Sinai",31.1383,33.7965,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$,01593581890,www.cleaneatz27.com
+196,Fit Kitchen 5,فيت كيتشن 5,South Sinai,El Tor City,"El Tor City Main Street, South Sinai",28.2412,33.6212,Healthy Meals,Diet Meals & Calculated Calories,10,$,01226847984,www.fitkitchen5.com
+197,Diet House 71,دايت هاوس 71,Cairo,Zamalek,"Zamalek Main Street, Cairo",30.0407,31.227,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$,01572183852,www.diethouse71.com
+198,Pure & Green 96,بيور آند جرين 96,Giza,Haram,"Haram Main Street, Giza",29.9786,31.2264,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$,01265001189,www.puregreen96.com
+199,The Salad Bar 61,ذا سالاد بار 61,Alexandria,Sidi Gaber,"Sidi Gaber Main Street, Alexandria",31.2025,29.9232,Salads & Healthy,Salads & Soups & Grills,8,$$,01042806246,www.thesaladbar61.com
+200,Fit Kitchen 2,فيت كيتشن 2,Qalyubia,El Obour,"El Obour Main Street, Qalyubia",30.4708,31.1709,Healthy Meals,Diet Meals & Calculated Calories,9,$$$,01276127418,www.fitkitchen2.com
+201,The Salad Bar 62,ذا سالاد بار 62,Gharbia,Samanoud,"Samanoud Main Street, Gharbia",30.7911,31.0137,Salads & Healthy,Salads & Soups & Grills,8,$,01175980085,www.thesaladbar62.com
+202,Ocean Fresh Grills 48,أوشن فريش جريلز 48,Monufia,Sadat City,"Sadat City Main Street, Monufia",30.5609,31.0219,Seafood,Fresh Grilled Seafood,7,$$$,01164744569,www.oceanfreshgrills48.com
+203,Pure & Green 21,بيور آند جرين 21,Sharqia,Zagazig,"Zagazig Main Street, Sharqia",30.5908,31.4916,Vegan Healthy,Plant-Based Bowls & Smoothies,8,$,01042682774,www.puregreen21.com
+204,Diet House 12,دايت هاوس 12,Dakahlia,Mansoura,"Mansoura Main Street, Dakahlia",31.0396,31.38,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$,01231281365,www.diethouse12.com
+205,Fit Kitchen 42,فيت كيتشن 42,Damietta,Faraskour,"Faraskour Main Street, Damietta",31.4121,31.8004,Healthy Meals,Diet Meals & Calculated Calories,8,$,01174054265,www.fitkitchen42.com
+206,Clean Eatz 75,كلين إيتس 75,Kafr El Sheikh,Metoubes,"Metoubes Main Street, Kafr El Sheikh",31.1072,30.9265,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$,01084218886,www.cleaneatz75.com
+207,Clean Eatz 90,كلين إيتس 90,Beheira,Damanhur,"Damanhur Main Street, Beheira",31.0332,30.4787,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01074812901,www.cleaneatz90.com
+208,Healthy Grills 5,هيلثي جريلز 5,Ismailia,Fayed,"Fayed Main Street, Ismailia",30.5877,32.2639,Grilled Healthy,Egyptian Grills & Salads,10,$$,01016130755,www.healthygrills5.com
+209,Healthy Grills 80,هيلثي جريلز 80,Port Said,El Tarh El Bahr,"El Tarh El Bahr Main Street, Port Said",31.2707,32.3031,Grilled Healthy,Egyptian Grills & Salads,8,$$$,01278004452,www.healthygrills80.com
+210,Ocean Fresh Grills 23,أوشن فريش جريلز 23,Suez,El Arbaeen,"El Arbaeen Main Street, Suez",29.9523,32.5448,Seafood,Fresh Grilled Seafood,10,$$,01565676238,www.oceanfreshgrills23.com
+211,Lychee Express 33,ليتشي إكسبريس 33,Faiyum,Itsa,"Itsa Main Street, Faiyum",29.3217,30.8514,Healthy Juices & Bowls,Smoothies & Salads,10,$$,01111604403,www.lycheeexpress33.com
+212,Glow Healthy 19,جلو هيلثي 19,Beni Suef,Ahnasia,"Ahnasia Main Street, Beni Suef",29.0795,31.0841,Healthy Bowls & Wraps,Salads & Bowls & Wraps,7,$,01088669786,www.glowhealthy19.com
+213,Glow Healthy 49,جلو هيلثي 49,Minya,Minya City,"Minya City Main Street, Minya",28.0856,30.7451,Healthy Bowls & Wraps,Salads & Bowls & Wraps,8,$,01048384882,www.glowhealthy49.com
+214,Zero Calorie 99,زيرو كالوري 99,Assiut,Abu Tig,"Abu Tig Main Street, Assiut",27.169,31.1874,Diet Restaurant,Grilled & Diet Calculated Meals,10,$$$,01059992892,www.zerocalorie99.com
+215,The Salad Bar 91,ذا سالاد بار 91,Sohag,Balyana,"Balyana Main Street, Sohag",26.5528,31.6988,Salads & Healthy,Salads & Soups & Grills,8,$$$,01233091951,www.thesaladbar91.com
+216,Ocean Fresh Grills 46,أوشن فريش جريلز 46,Qena,Qus,"Qus Main Street, Qena",26.1513,32.7364,Seafood,Fresh Grilled Seafood,10,$$,01115918278,www.oceanfreshgrills46.com
+217,The Salad Bar 18,ذا سالاد بار 18,Luxor,Armant,"Armant Main Street, Luxor",25.682,32.6282,Salads & Healthy,Salads & Soups & Grills,7,$$,01539173575,www.thesaladbar18.com
+218,Diet House 53,دايت هاوس 53,Aswan,Daraw,"Daraw Main Street, Aswan",24.09,32.8919,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$,01240240068,www.diethouse53.com
+219,Glow Healthy 52,جلو هيلثي 52,Red Sea,Hurghada,"Hurghada Main Street, Red Sea",27.2448,33.7983,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$,01526778718,www.glowhealthy52.com
+220,Lychee Express 16,ليتشي إكسبريس 16,New Valley,Kharga Oasis,"Kharga Oasis Main Street, New Valley",25.4442,30.5562,Healthy Juices & Bowls,Smoothies & Salads,8,$$,01074693412,www.lycheeexpress16.com
+221,Fit Kitchen 77,فيت كيتشن 77,Matrouh,El Alamein,"El Alamein Main Street, Matrouh",31.364,27.2415,Healthy Meals,Diet Meals & Calculated Calories,7,$,01583124490,www.fitkitchen77.com
+222,Lychee Express 78,ليتشي إكسبريس 78,North Sinai,Rafah,"Rafah Main Street, North Sinai",31.1453,33.8005,Healthy Juices & Bowls,Smoothies & Salads,10,$$,01015441956,www.lycheeexpress78.com
+223,The Salad Bar 82,ذا سالاد بار 82,South Sinai,Dahab,"Dahab Main Street, South Sinai",28.236,33.6268,Salads & Healthy,Salads & Soups & Grills,10,$,01266922840,www.thesaladbar82.com
+224,Zero Calorie 82,زيرو كالوري 82,Cairo,Heliopolis,"Heliopolis Main Street, Cairo",30.0589,31.2242,Diet Restaurant,Grilled & Diet Calculated Meals,10,$,01193662895,www.zerocalorie82.com
+225,Zero Calorie 98,زيرو كالوري 98,Giza,Mohandessin,"Mohandessin Main Street, Giza",29.9896,31.2254,Diet Restaurant,Grilled & Diet Calculated Meals,10,$,01218765656,www.zerocalorie98.com
+226,Pure & Green 33,بيور آند جرين 33,Alexandria,Roushdy,"Roushdy Main Street, Alexandria",31.2015,29.9039,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$,01041634147,www.puregreen33.com
+227,The Salad Bar 53,ذا سالاد بار 53,Qalyubia,Shebin El Qanater,"Shebin El Qanater Main Street, Qalyubia",30.455,31.1747,Salads & Healthy,Salads & Soups & Grills,8,$,01045311950,www.thesaladbar53.com
+228,Lychee Express 21,ليتشي إكسبريس 21,Gharbia,Samanoud,"Samanoud Main Street, Gharbia",30.7862,30.9986,Healthy Juices & Bowls,Smoothies & Salads,9,$$,01250716227,www.lycheeexpress21.com
+229,Healthy Grills 21,هيلثي جريلز 21,Monufia,Sadat City,"Sadat City Main Street, Monufia",30.5561,30.9968,Grilled Healthy,Egyptian Grills & Salads,10,$$$,01191796513,www.healthygrills21.com
+230,Diet House 45,دايت هاوس 45,Sharqia,10th of Ramadan,"10th of Ramadan Main Street, Sharqia",30.5962,31.5073,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$,01026299935,www.diethouse45.com
+231,Healthy Grills 26,هيلثي جريلز 26,Dakahlia,Talkha,"Talkha Main Street, Dakahlia",31.04,31.3683,Grilled Healthy,Egyptian Grills & Salads,9,$,01297126109,www.healthygrills26.com
+232,Pure & Green 45,بيور آند جرين 45,Damietta,Kafr Saad,"Kafr Saad Main Street, Damietta",31.4126,31.8173,Vegan Healthy,Plant-Based Bowls & Smoothies,7,$,01225167613,www.puregreen45.com
+233,Fit Kitchen 11,فيت كيتشن 11,Kafr El Sheikh,Baltim,"Baltim Main Street, Kafr El Sheikh",31.1091,30.9429,Healthy Meals,Diet Meals & Calculated Calories,8,$,01059666434,www.fitkitchen11.com
+234,Healthy Grills 82,هيلثي جريلز 82,Beheira,Abu Hummus,"Abu Hummus Main Street, Beheira",31.0306,30.4657,Grilled Healthy,Egyptian Grills & Salads,8,$$$,01133620504,www.healthygrills82.com
+235,Zero Calorie 52,زيرو كالوري 52,Ismailia,Ismailia City,"Ismailia City Main Street, Ismailia",30.5954,32.2687,Diet Restaurant,Grilled & Diet Calculated Meals,7,$$,01148387868,www.zerocalorie52.com
+236,Diet House 82,دايت هاوس 82,Port Said,El Arab,"El Arab Main Street, Port Said",31.2643,32.3089,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$,01134667605,www.diethouse82.com
+237,Ocean Fresh Grills 77,أوشن فريش جريلز 77,Suez,Port Tawfik,"Port Tawfik Main Street, Suez",29.9603,32.5315,Seafood,Fresh Grilled Seafood,8,$$,01177030548,www.oceanfreshgrills77.com
+238,Healthy Grills 58,هيلثي جريلز 58,Faiyum,Sinnuris,"Sinnuris Main Street, Faiyum",29.3086,30.8477,Grilled Healthy,Egyptian Grills & Salads,7,$$$,01169029698,www.healthygrills58.com
+239,Lychee Express 51,ليتشي إكسبريس 51,Beni Suef,Ahnasia,"Ahnasia Main Street, Beni Suef",29.071,31.1063,Healthy Juices & Bowls,Smoothies & Salads,7,$$,01553067981,www.lycheeexpress51.com
+240,Zero Calorie 2,زيرو كالوري 2,Minya,Mallawi,"Mallawi Main Street, Minya",28.084,30.7495,Diet Restaurant,Grilled & Diet Calculated Meals,8,$,01152161189,www.zerocalorie2.com
+241,Zero Calorie 82,زيرو كالوري 82,Assiut,Abu Tig,"Abu Tig Main Street, Assiut",27.1653,31.1708,Diet Restaurant,Grilled & Diet Calculated Meals,8,$$,01148829737,www.zerocalorie82.com
+242,Ocean Fresh Grills 56,أوشن فريش جريلز 56,Sohag,Balyana,"Balyana Main Street, Sohag",26.5684,31.6942,Seafood,Fresh Grilled Seafood,8,$$$,01267835812,www.oceanfreshgrills56.com
+243,Diet House 11,دايت هاوس 11,Qena,Qena City,"Qena City Main Street, Qena",26.1679,32.7391,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$$,01263711454,www.diethouse11.com
+244,The Salad Bar 7,ذا سالاد بار 7,Luxor,Karnak,"Karnak Main Street, Luxor",25.6932,32.652,Salads & Healthy,Salads & Soups & Grills,9,$$,01130044928,www.thesaladbar7.com
+245,Zero Calorie 16,زيرو كالوري 16,Aswan,Daraw,"Daraw Main Street, Aswan",24.0911,32.905,Diet Restaurant,Grilled & Diet Calculated Meals,7,$$,01045817117,www.zerocalorie16.com
+246,Lychee Express 69,ليتشي إكسبريس 69,Red Sea,Marsa Alam,"Marsa Alam Main Street, Red Sea",27.246,33.8163,Healthy Juices & Bowls,Smoothies & Salads,8,$,01164606479,www.lycheeexpress69.com
+247,Pure & Green 64,بيور آند جرين 64,New Valley,Baris,"Baris Main Street, New Valley",25.4402,30.5522,Vegan Healthy,Plant-Based Bowls & Smoothies,8,$$$,01180751912,www.puregreen64.com
+248,Pure & Green 17,بيور آند جرين 17,Matrouh,El Alamein,"El Alamein Main Street, Matrouh",31.3658,27.2244,Vegan Healthy,Plant-Based Bowls & Smoothies,8,$$,01514432412,www.puregreen17.com
+249,Diet House 19,دايت هاوس 19,North Sinai,Bir El Abd,"Bir El Abd Main Street, North Sinai",31.1417,33.7911,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$,01069866490,www.diethouse19.com
+250,Pure & Green 63,بيور آند جرين 63,South Sinai,Sharm El Sheikh,"Sharm El Sheikh Main Street, South Sinai",28.2383,33.631,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$$$,01161141061,www.puregreen63.com
+251,Ocean Fresh Grills 56,أوشن فريش جريلز 56,Cairo,Zamalek,"Zamalek Main Street, Cairo",30.0341,31.2318,Seafood,Fresh Grilled Seafood,7,$$$,01024509551,www.oceanfreshgrills56.com
+252,Glow Healthy 76,جلو هيلثي 76,Giza,Faisal,"Faisal Main Street, Giza",29.9744,31.2023,Healthy Bowls & Wraps,Salads & Bowls & Wraps,9,$$,01146783254,www.glowhealthy76.com
+253,Diet House 19,دايت هاوس 19,Alexandria,Roushdy,"Roushdy Main Street, Alexandria",31.1871,29.9326,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$$,01077800973,www.diethouse19.com
+254,Ocean Fresh Grills 77,أوشن فريش جريلز 77,Qalyubia,El Obour,"El Obour Main Street, Qalyubia",30.4712,31.1691,Seafood,Fresh Grilled Seafood,9,$$,01218614860,www.oceanfreshgrills77.com
+255,Diet House 43,دايت هاوس 43,Gharbia,Samanoud,"Samanoud Main Street, Gharbia",30.7857,30.9864,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$,01525501330,www.diethouse43.com
+256,Zero Calorie 2,زيرو كالوري 2,Monufia,Shibin El Kom,"Shibin El Kom Main Street, Monufia",30.5659,31.0119,Diet Restaurant,Grilled & Diet Calculated Meals,9,$$,01127334103,www.zerocalorie2.com
+257,Pure & Green 23,بيور آند جرين 23,Sharqia,Zagazig,"Zagazig Main Street, Sharqia",30.5701,31.5012,Vegan Healthy,Plant-Based Bowls & Smoothies,8,$$,01277895777,www.puregreen23.com
+258,Ocean Fresh Grills 28,أوشن فريش جريلز 28,Dakahlia,Mansoura,"Mansoura Main Street, Dakahlia",31.0307,31.3849,Seafood,Fresh Grilled Seafood,10,$$,01163782417,www.oceanfreshgrills28.com
+259,Fit Kitchen 87,فيت كيتشن 87,Damietta,Faraskour,"Faraskour Main Street, Damietta",31.4224,31.8207,Healthy Meals,Diet Meals & Calculated Calories,8,$,01525551145,www.fitkitchen87.com
+260,The Salad Bar 46,ذا سالاد بار 46,Kafr El Sheikh,Baltim,"Baltim Main Street, Kafr El Sheikh",31.121,30.9304,Salads & Healthy,Salads & Soups & Grills,7,$,01165625985,www.thesaladbar46.com
+261,Diet House 94,دايت هاوس 94,Beheira,Itay El Barud,"Itay El Barud Main Street, Beheira",31.0406,30.4801,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$,01021135562,www.diethouse94.com
+262,Glow Healthy 72,جلو هيلثي 72,Ismailia,Abu Suweir,"Abu Suweir Main Street, Ismailia",30.5832,32.2669,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$,01093794938,www.glowhealthy72.com
+263,Lychee Express 68,ليتشي إكسبريس 68,Port Said,El Arab,"El Arab Main Street, Port Said",31.2544,32.2944,Healthy Juices & Bowls,Smoothies & Salads,8,$$,01056408908,www.lycheeexpress68.com
+264,Fit Kitchen 14,فيت كيتشن 14,Suez,El Arbaeen,"El Arbaeen Main Street, Suez",29.973,32.5428,Healthy Meals,Diet Meals & Calculated Calories,8,$$$,01511162377,www.fitkitchen14.com
+265,Zero Calorie 13,زيرو كالوري 13,Faiyum,Sinnuris,"Sinnuris Main Street, Faiyum",29.2951,30.8455,Diet Restaurant,Grilled & Diet Calculated Meals,10,$$$,01057362071,www.zerocalorie13.com
+266,Healthy Grills 15,هيلثي جريلز 15,Beni Suef,Nasser,"Nasser Main Street, Beni Suef",29.0809,31.1018,Grilled Healthy,Egyptian Grills & Salads,7,$$$,01065227302,www.healthygrills15.com
+267,Diet House 94,دايت هاوس 94,Minya,Samalut,"Samalut Main Street, Minya",28.0891,30.7642,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$,01052254842,www.diethouse94.com
+268,Lychee Express 56,ليتشي إكسبريس 56,Assiut,Dairut,"Dairut Main Street, Assiut",27.1667,31.1773,Healthy Juices & Bowls,Smoothies & Salads,7,$$,01158995674,www.lycheeexpress56.com
+269,Pure & Green 66,بيور آند جرين 66,Sohag,Maragha,"Maragha Main Street, Sohag",26.5688,31.7004,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$$$,01238094120,www.puregreen66.com
+270,Diet House 35,دايت هاوس 35,Qena,Nag Hammadi,"Nag Hammadi Main Street, Qena",26.1522,32.74,Healthy Fast Food,Healthy Burgers & Sandwiches,8,$$$,01589247960,www.diethouse35.com
+271,Healthy Grills 92,هيلثي جريلز 92,Luxor,East Bank,"East Bank Main Street, Luxor",25.6763,32.6435,Grilled Healthy,Egyptian Grills & Salads,9,$,01521815623,www.healthygrills92.com
+272,Zero Calorie 96,زيرو كالوري 96,Aswan,Philae,"Philae Main Street, Aswan",24.0855,32.8951,Diet Restaurant,Grilled & Diet Calculated Meals,9,$,01180977205,www.zerocalorie96.com
+273,Pure & Green 67,بيور آند جرين 67,Red Sea,Safaga,"Safaga Main Street, Red Sea",27.2644,33.8264,Vegan Healthy,Plant-Based Bowls & Smoothies,7,$,01262264748,www.puregreen67.com
+274,Pure & Green 49,بيور آند جرين 49,New Valley,Baris,"Baris Main Street, New Valley",25.4275,30.5485,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$,01197946998,www.puregreen49.com
+275,Fit Kitchen 13,فيت كيتشن 13,Matrouh,Dabaa,"Dabaa Main Street, Matrouh",31.3562,27.2279,Healthy Meals,Diet Meals & Calculated Calories,8,$$,01058071694,www.fitkitchen13.com
+276,Ocean Fresh Grills 91,أوشن فريش جريلز 91,North Sinai,Sheikh Zuweid,"Sheikh Zuweid Main Street, North Sinai",31.1252,33.7903,Seafood,Fresh Grilled Seafood,10,$,01216682874,www.oceanfreshgrills91.com
+277,Lychee Express 81,ليتشي إكسبريس 81,South Sinai,Nuweiba,"Nuweiba Main Street, South Sinai",28.2529,33.613,Healthy Juices & Bowls,Smoothies & Salads,7,$$$,01234858154,www.lycheeexpress81.com
+278,The Salad Bar 55,ذا سالاد بار 55,Cairo,Nasr City,"Nasr City Main Street, Cairo",30.0466,31.2323,Salads & Healthy,Salads & Soups & Grills,9,$$$,01057177929,www.thesaladbar55.com
+279,Clean Eatz 44,كلين إيتس 44,Giza,Sheikh Zayed,"Sheikh Zayed Main Street, Giza",29.9959,31.2057,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$,01280245119,www.cleaneatz44.com
+280,Healthy Grills 67,هيلثي جريلز 67,Alexandria,Sidi Gaber,"Sidi Gaber Main Street, Alexandria",31.2004,29.9273,Grilled Healthy,Egyptian Grills & Salads,10,$,01090884984,www.healthygrills67.com
+281,Lychee Express 48,ليتشي إكسبريس 48,Qalyubia,Khanka,"Khanka Main Street, Qalyubia",30.4565,31.1835,Healthy Juices & Bowls,Smoothies & Salads,7,$,01565872647,www.lycheeexpress48.com
+282,Ocean Fresh Grills 87,أوشن فريش جريلز 87,Gharbia,El Mahalla El Kubra,"El Mahalla El Kubra Main Street, Gharbia",30.7929,30.9989,Seafood,Fresh Grilled Seafood,7,$,01089136763,www.oceanfreshgrills87.com
+283,Clean Eatz 43,كلين إيتس 43,Monufia,Shibin El Kom,"Shibin El Kom Main Street, Monufia",30.5466,31.0131,Healthy Fast Food,Healthy Burgers & Sandwiches,10,$$$,01559570297,www.cleaneatz43.com
+284,Pure & Green 46,بيور آند جرين 46,Sharqia,Faqous,"Faqous Main Street, Sharqia",30.5763,31.4956,Vegan Healthy,Plant-Based Bowls & Smoothies,9,$,01085909099,www.puregreen46.com
+285,Glow Healthy 98,جلو هيلثي 98,Dakahlia,Mansoura,"Mansoura Main Street, Dakahlia",31.0331,31.3781,Healthy Bowls & Wraps,Salads & Bowls & Wraps,7,$$,01279559081,www.glowhealthy98.com
+286,Ocean Fresh Grills 87,أوشن فريش جريلز 87,Damietta,Faraskour,"Faraskour Main Street, Damietta",31.432,31.8204,Seafood,Fresh Grilled Seafood,8,$,01221684514,www.oceanfreshgrills87.com
+287,Glow Healthy 23,جلو هيلثي 23,Kafr El Sheikh,Qallin,"Qallin Main Street, Kafr El Sheikh",31.1002,30.9493,Healthy Bowls & Wraps,Salads & Bowls & Wraps,7,$$$,01085945146,www.glowhealthy23.com
+288,The Salad Bar 60,ذا سالاد بار 60,Beheira,Itay El Barud,"Itay El Barud Main Street, Beheira",31.0231,30.4547,Salads & Healthy,Salads & Soups & Grills,9,$$,01244673573,www.thesaladbar60.com
+289,Glow Healthy 19,جلو هيلثي 19,Ismailia,El Tell El Kebir,"El Tell El Kebir Main Street, Ismailia",30.6084,32.263,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$,01236704874,www.glowhealthy19.com
+290,Clean Eatz 54,كلين إيتس 54,Port Said,Port Fouad,"Port Fouad Main Street, Port Said",31.2706,32.295,Healthy Fast Food,Healthy Burgers & Sandwiches,9,$$,01093842369,www.cleaneatz54.com
+291,Lychee Express 22,ليتشي إكسبريس 22,Suez,Ganayen,"Ganayen Main Street, Suez",29.9745,32.5477,Healthy Juices & Bowls,Smoothies & Salads,8,$,01535462707,www.lycheeexpress22.com
+292,Lychee Express 22,ليتشي إكسبريس 22,Faiyum,Itsa,"Itsa Main Street, Faiyum",29.3099,30.8357,Healthy Juices & Bowls,Smoothies & Salads,7,$$,01085051299,www.lycheeexpress22.com
+293,Clean Eatz 47,كلين إيتس 47,Beni Suef,Nasser,"Nasser Main Street, Beni Suef",29.0725,31.0906,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$,01298550691,www.cleaneatz47.com
+294,Ocean Fresh Grills 71,أوشن فريش جريلز 71,Minya,Bani Mazar,"Bani Mazar Main Street, Minya",28.0858,30.7645,Seafood,Fresh Grilled Seafood,8,$$$,01085731898,www.oceanfreshgrills71.com
+295,Healthy Grills 32,هيلثي جريلز 32,Assiut,Asyut City,"Asyut City Main Street, Assiut",27.1874,31.1797,Grilled Healthy,Egyptian Grills & Salads,9,$$,01181330198,www.healthygrills32.com
+296,Healthy Grills 70,هيلثي جريلز 70,Sohag,Tahta,"Tahta Main Street, Sohag",26.5636,31.6869,Grilled Healthy,Egyptian Grills & Salads,7,$,01054162389,www.healthygrills70.com
+297,Healthy Grills 35,هيلثي جريلز 35,Qena,Deshna,"Deshna Main Street, Qena",26.1716,32.7312,Grilled Healthy,Egyptian Grills & Salads,7,$$,01553367859,www.healthygrills35.com
+298,Glow Healthy 70,جلو هيلثي 70,Luxor,East Bank,"East Bank Main Street, Luxor",25.6889,32.6319,Healthy Bowls & Wraps,Salads & Bowls & Wraps,10,$,01240480843,www.glowhealthy70.com
+299,Zero Calorie 74,زيرو كالوري 74,Aswan,Kom Ombo,"Kom Ombo Main Street, Aswan",24.0763,32.9091,Diet Restaurant,Grilled & Diet Calculated Meals,10,$,01160549302,www.zerocalorie74.com
+300,Diet House 58,دايت هاوس 58,Red Sea,Hurghada,"Hurghada Main Street, Red Sea",27.2668,33.7977,Healthy Fast Food,Healthy Burgers & Sandwiches,7,$$$,01513642237,www.diethouse58.com
